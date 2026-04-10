@@ -1,0 +1,22 @@
+# Ignore editor and OS files
+.DS_Store
+*.swp
+*.swo
+
+# Node
+node_modules/
+
+# VS Code
+.vscode/
+
+# Environment files and private keys
+.env
+*.pem
+*.key
+
+# Fish variables (may contain machine-specific state)
+fish_variables
+
+# Backup and cache
+.cache/
+*.bak
